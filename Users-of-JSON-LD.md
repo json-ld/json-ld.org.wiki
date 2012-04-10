@@ -3,7 +3,9 @@
 - [IKS project](http://wiki.iks-project.eu/index.php/Main_Page):
   - [Apache stanbol](http://incubator.apache.org/stanbol/docs/trunk/factstore/specification.html)
   - [VIE](http://wiki.iks-project.eu/index.php/VIE)
+  - [Create](http://createjs.org/)
   - [Palsu](http://blog.iks-project.eu/palsu-interactive-meeting-tool-using-vie-and-apache-stanbol/)
+  - [Proggi](http://bergie.iki.fi/blog/business_analytics_with_couchdb_and_noflo/)
 - [kTBS (Kernel for Trace Based System)](http://readthedocs.org/docs/kernel-for-trace-based-systems/en/latest/tutorials/rest-json.html)
 - [RDFa test suite](http://rdfa.info/test-suite/)
 - OpenLink's
