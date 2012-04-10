@@ -2,7 +2,7 @@
 - [seevl](http://blog.seevl.net/2011/08/18/about-json-ld-and-content-negotiation/)
 - [IKS project](http://wiki.iks-project.eu/index.php/Main_Page):
   - [Apache stanbol](http://incubator.apache.org/stanbol/docs/trunk/factstore/specification.html)
-  - [VIE](http://wiki.iks-project.eu/index.php/VIE)
+  - [VIE](http://viejs.org/)
   - [Create](http://createjs.org/)
   - [Palsu](http://blog.iks-project.eu/palsu-interactive-meeting-tool-using-vie-and-apache-stanbol/)
   - [Proggis](http://bergie.iki.fi/blog/business_analytics_with_couchdb_and_noflo/)
