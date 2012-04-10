@@ -1,0 +1,22 @@
+## Users of JSON-LD
+
+- [payswarm](http://payswarm.com/)
+- [seevl](http://blog.seevl.net/2011/08/18/about-json-ld-and-content-negotiation/)
+- [IKS project](http://wiki.iks-project.eu/index.php/Main_Page):
+  - [Apache stanbol](http://incubator.apache.org/stanbol/docs/trunk/factstore/specification.html)
+  - [VIE](http://wiki.iks-project.eu/index.php/VIE)
+  - [Palsu](http://blog.iks-project.eu/palsu-interactive-meeting-tool-using-vie-and-apache-stanbol/)
+- [kTBS (Kernel for Trace Based System)](http://readthedocs.org/docs/kernel-for-trace-based-systems/en/latest/tutorials/rest-json.html)
+- [RDFa test suite](http://rdfa.info/test-suite/)
+- OpenLink's
+  - [Virtuoso](http://virtuoso.openlinksw.com/whats-new/) ([DBpedia](http://dbpedia.org/))
+  - [URIBurner](http://uriburner.com/)
+- [su4j](https://bitbucket.org/fundacionctic/su4j/wiki/endpoint)
+
+and these projects are considering/discussing it:
+
+- [Helios](http://documentation.heliosvoting.org/verification-specs/helios-v4)
+- [unhosted.org](http://unhosted.org/)
+- [Joshfire Factory](http://developer.joshfire.com/doc/dev/datasources/normalization)
+- [Drupal](http://groups.drupal.org/node/197583)
+- [Midgard](https://github.com/midgardproject/midgard-core/issues/95)
