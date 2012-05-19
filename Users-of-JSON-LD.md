@@ -21,3 +21,4 @@ and these projects are considering/discussing it:
 - [Drupal](http://groups.drupal.org/node/197583)
 - [Midgard](https://github.com/midgardproject/midgard-core/issues/95)
 - [IMS Global - Learning Tools Interoperability v2.0](http://www.imsglobal.org/toolsinteroperability2.cfm)
+- [SMART Platforms](http://smartplatforms.org)
