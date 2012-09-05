@@ -12,13 +12,14 @@
   - [Virtuoso](http://virtuoso.openlinksw.com/whats-new/) ([DBpedia](http://dbpedia.org/))
   - [URIBurner](http://uriburner.com/)
 - [su4j](https://bitbucket.org/fundacionctic/su4j/wiki/endpoint)
+- [openknowledgegraph.org](http://openknowledgegraph.org/)
 
 and these projects are considering/discussing it:
 
+- [Drupal](http://groups.drupal.org/node/237443)
 - [Helios](http://documentation.heliosvoting.org/verification-specs/helios-v4)
 - [unhosted.org](http://unhosted.org/)
 - [Joshfire Factory](http://developer.joshfire.com/doc/dev/datasources/normalization)
-- [Drupal](http://groups.drupal.org/node/197583)
 - [Midgard](https://github.com/midgardproject/midgard-core/issues/95)
 - [IMS Global - Learning Tools Interoperability v2.0](http://www.imsglobal.org/toolsinteroperability2.cfm)
 - [SMART Platforms](http://smartplatforms.org)
