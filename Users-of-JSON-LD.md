@@ -23,3 +23,4 @@ and these projects are considering/discussing it:
 - [Midgard](https://github.com/midgardproject/midgard-core/issues/95)
 - [IMS Global - Learning Tools Interoperability v2.0](http://www.imsglobal.org/toolsinteroperability2.cfm)
 - [SMART Platforms](http://smartplatforms.org)
+- [gleams](glea.ms) - RSS, OPML and JSON feed publishing and aggregation platform that emphasizes minimalistic design and architecture, loosely connected decentralized networks, and open protocols. Planned are p2p payments, multi-network hashtag handling and various interoperable components for social and private messaging. 
