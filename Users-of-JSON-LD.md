@@ -13,6 +13,7 @@
   - [URIBurner](http://uriburner.com/)
 - [su4j](https://bitbucket.org/fundacionctic/su4j/wiki/endpoint)
 - [openknowledgegraph.org](http://openknowledgegraph.org/)
+- [Digital Public Library of America platform](https://github.com/dpla/platform/wiki)
 
 and these projects are considering/discussing it:
 
