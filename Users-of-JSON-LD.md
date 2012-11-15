@@ -14,6 +14,7 @@
 - [su4j](https://bitbucket.org/fundacionctic/su4j/wiki/endpoint)
 - [openknowledgegraph.org](http://openknowledgegraph.org/)
 - [Digital Public Library of America platform](https://github.com/dpla/platform/wiki)
+- [graphitejs](https://github.com/megoth/graphitejs)
 
 and these projects are considering/discussing it:
 
