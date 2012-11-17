@@ -15,6 +15,7 @@
 - [openknowledgegraph.org](http://openknowledgegraph.org/)
 - [Digital Public Library of America platform](https://github.com/dpla/platform/wiki)
 - [graphitejs](https://github.com/megoth/graphitejs)
+- [Beakit](http://www.beakit.com/)
 
 and these projects are considering/discussing it:
 
