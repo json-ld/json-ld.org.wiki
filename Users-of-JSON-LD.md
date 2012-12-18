@@ -16,6 +16,7 @@
 - [Digital Public Library of America platform](https://github.com/dpla/platform/wiki)
 - [graphitejs](https://github.com/megoth/graphitejs)
 - [Beakit](http://www.beakit.com/)
+- [directory.occupy.net](directory.occupy.net)
 
 and these projects are considering/discussing it:
 
