@@ -20,6 +20,7 @@
 - [IMS Global - Learning Tools Interoperability v2.0](http://www.imsglobal.org//pressreleases/pr121113.html)
 - [BBC](http://www.bbc.co.uk/blogs/internet/posts/Linked-Data-Connecting-together-th
 e-BBCs-Online-Content), see also [this discussion thread](http://lists.w3.org/Archives/Public/public-linked-json/2013Feb/0103.html)
+- [Open Annotation](http://www.openannotation.org/spec/core/publishing.html)
 
 and these projects are considering/discussing it:
 
