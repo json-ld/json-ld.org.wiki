@@ -16,7 +16,6 @@ The logo should meet the requirements below:
   - Translate to a 2 color look
     - 2 color (black/white, 2 greys, etc)
   - Ability to be inverted if running on a dark background
-  - Should not be confused with the past or present Adobe Flex logo
 
 **Note:** The design as accepted by popular vote will be treated as a proposal that can be tweaked and cemented into it's final published form.
 
