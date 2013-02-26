@@ -1,7 +1,7 @@
 JSON-LD Logo Contest
 ====================
 
-JSON-LD started as a community project and will (hopefully soon) become an official W3C standard. The time has come for a re-branding and you can contribute by proposing the new JSON-LD logo.
+JSON-LD started as a community project and will (hopefully soon) become an official W3C standard. The time has come for a re-branding and you can contribute by proposing the new JSON-LD logo (plus points for a redesign of our homepage).
 
 Your proposal link will be published on the [JSON-LD wiki](logo-submissions) next to the other proposals. On a date to be specified the community will choose the new logo through voting on the [JSON-LD mailing list](http://lists.w3.org/Archives/Public/public-linked-json/).
 
