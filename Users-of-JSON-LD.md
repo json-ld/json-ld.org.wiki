@@ -24,7 +24,6 @@ e-BBCs-Online-Content), see also [this discussion thread](http://lists.w3.org/Ar
 
 and these projects are considering/discussing it:
 
-- [Drupal](http://groups.drupal.org/node/237443)
 - [Helios](http://documentation.heliosvoting.org/verification-specs/helios-v4)
 - [unhosted.org](http://unhosted.org/)
 - [Joshfire Factory](http://developer.joshfire.com/doc/dev/datasources/normalization)
