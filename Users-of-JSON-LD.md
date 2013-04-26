@@ -11,6 +11,7 @@
 - OpenLink's
   - [Virtuoso](http://virtuoso.openlinksw.com/whats-new/) ([DBpedia](http://dbpedia.org/))
   - [URIBurner](http://uriburner.com/)
+  - [Vapour](http://uriburner.com/vapour)
 - [su4j](https://bitbucket.org/fundacionctic/su4j/wiki/endpoint)
 - [openknowledgegraph.org](http://openknowledgegraph.org/)
 - [Digital Public Library of America platform](https://github.com/dpla/platform/wiki)
