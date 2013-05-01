@@ -22,6 +22,7 @@
 - [BBC](http://www.bbc.co.uk/blogs/internet/posts/Linked-Data-Connecting-together-th
 e-BBCs-Online-Content), see also [this discussion thread](http://lists.w3.org/Archives/Public/public-linked-json/2013Feb/0103.html)
 - [Open Annotation](http://www.openannotation.org/spec/core/publishing.html)
+- [Wf4Ever](http://purl.org/wf4ever/ro-bundle)
 
 and these projects are considering/discussing it:
 
