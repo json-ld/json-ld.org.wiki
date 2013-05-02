@@ -24,7 +24,7 @@ e-BBCs-Online-Content), see also [this discussion thread](http://lists.w3.org/Ar
 - [Open Annotation](http://www.openannotation.org/spec/core/publishing.html)
 - [Wf4Ever](http://purl.org/wf4ever/ro-bundle)
 
-and these projects are considering/discussing it:
+And these projects are considering/discussing it:
 
 - [Helios](http://documentation.heliosvoting.org/verification-specs/helios-v4)
 - [unhosted.org](http://unhosted.org/)
