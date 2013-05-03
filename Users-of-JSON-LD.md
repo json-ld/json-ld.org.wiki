@@ -33,4 +33,4 @@ And these projects are considering/discussing it:
 - [SMART Platforms](http://smartplatforms.org)
 - [gleams](http://glea.ms) - RSS, OPML and JSON feed publishing and aggregation platform that emphasizes minimalistic design and architecture, loosely connected decentralized networks, and open protocols. Planned are p2p payments, multi-network hashtag handling and various interoperable components for social and private messaging. 
 - [Profiles Research Networking Software](http://profiles.catalyst.harvard.edu/)
-- [OParl](http://oparl.de/)
+- [OParl](http://oparl.de/), see also [this German discussion thread](https://github.com/OParl/specs/issues/10)
