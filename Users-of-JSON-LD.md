@@ -1,3 +1,4 @@
+- [Google](http://googleappsdeveloper.blogspot.co.uk/2013/05/introducing-actions-in-inbox-powered-by.html)
 - [PaySwarm](http://payswarm.com/)
 - [seevl](http://blog.seevl.net/2011/08/18/about-json-ld-and-content-negotiation/)
 - [IKS project](http://wiki.iks-project.eu/index.php/Main_Page):
