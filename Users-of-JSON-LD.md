@@ -1,4 +1,8 @@
 - [Google](http://googleappsdeveloper.blogspot.co.uk/2013/05/introducing-actions-in-inbox-powered-by.html)
+- [BBC](http://www.bbc.co.uk/blogs/internet/posts/Linked-Data-Connecting-together-th
+e-BBCs-Online-Content), see also [this discussion thread](http://lists.w3.org/Archives/Public/public-linked-json/2013Feb/0103.html)
+- [Digital Public Library of America platform](https://github.com/dpla/platform/wiki)
+- [Globo.com](http://slideshare.net/icaromedeiros/linked-data-at-globocom)
 - [PaySwarm](http://payswarm.com/)
 - [seevl](http://blog.seevl.net/2011/08/18/about-json-ld-and-content-negotiation/)
 - [IKS project](http://wiki.iks-project.eu/index.php/Main_Page):
@@ -15,16 +19,12 @@
   - [Vapour](http://uriburner.com/vapour)
 - [su4j](https://bitbucket.org/fundacionctic/su4j/wiki/endpoint)
 - [openknowledgegraph.org](http://openknowledgegraph.org/)
-- [Digital Public Library of America platform](https://github.com/dpla/platform/wiki)
 - [graphitejs](https://github.com/megoth/graphitejs)
 - [Beakit](http://www.beakit.com/)
 - [directory.occupy.net](directory.occupy.net)
 - [IMS Global - Learning Tools Interoperability v2.0](http://www.imsglobal.org//pressreleases/pr121113.html)
-- [BBC](http://www.bbc.co.uk/blogs/internet/posts/Linked-Data-Connecting-together-th
-e-BBCs-Online-Content), see also [this discussion thread](http://lists.w3.org/Archives/Public/public-linked-json/2013Feb/0103.html)
 - [Open Annotation](http://www.openannotation.org/spec/core/publishing.html)
 - [Wf4Ever](http://purl.org/wf4ever/ro-bundle)
-- [Globo.com](http://slideshare.net/icaromedeiros/linked-data-at-globocom)
 
 And these projects are considering/discussing it:
 
