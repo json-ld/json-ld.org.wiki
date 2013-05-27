@@ -1,6 +1,5 @@
 - [Google](http://googleappsdeveloper.blogspot.co.uk/2013/05/introducing-actions-in-inbox-powered-by.html)
-- [BBC](http://www.bbc.co.uk/blogs/internet/posts/Linked-Data-Connecting-together-th
-e-BBCs-Online-Content), see also [this discussion thread](http://lists.w3.org/Archives/Public/public-linked-json/2013Feb/0103.html)
+- [BBC](http://www.bbc.co.uk/blogs/internet/posts/Linked-Data-Connecting-together-the-BBCs-Online-Content), see also [this discussion thread](http://lists.w3.org/Archives/Public/public-linked-json/2013Feb/0103.html)
 - [Digital Public Library of America platform](https://github.com/dpla/platform/wiki)
 - [Globo.com](http://slideshare.net/icaromedeiros/linked-data-at-globocom)
 - [PaySwarm](http://payswarm.com/)
