@@ -26,6 +26,7 @@ e-BBCs-Online-Content), see also [this discussion thread](http://lists.w3.org/Ar
 - [Open Annotation](http://www.openannotation.org/spec/core/publishing.html)
 - [Wf4Ever](http://purl.org/wf4ever/ro-bundle)
 - [currency2currency](http://www.currency2currency.org/)
+- [RDF Translator](http://rdf-translator.appspot.com/)
 
 And these projects are considering/discussing it:
 
