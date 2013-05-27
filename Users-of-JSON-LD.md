@@ -25,6 +25,7 @@ e-BBCs-Online-Content), see also [this discussion thread](http://lists.w3.org/Ar
 - [IMS Global - Learning Tools Interoperability v2.0](http://www.imsglobal.org//pressreleases/pr121113.html)
 - [Open Annotation](http://www.openannotation.org/spec/core/publishing.html)
 - [Wf4Ever](http://purl.org/wf4ever/ro-bundle)
+- [currency2currency](http://www.currency2currency.org/)
 
 And these projects are considering/discussing it:
 
