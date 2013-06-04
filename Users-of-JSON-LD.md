@@ -3,6 +3,7 @@
 - [Digital Public Library of America platform](https://github.com/dpla/platform/wiki)
 - [Globo.com](http://slideshare.net/icaromedeiros/linked-data-at-globocom)
 - [PaySwarm](http://payswarm.com/)
+- [OCLC WorldCat](http://www.worldcat.org/) ([details](http://dataliberate.com/2013/06/content-negotiation-for-worldcat/)]
 - [seevl](http://blog.seevl.net/2011/08/18/about-json-ld-and-content-negotiation/)
 - [IKS project](http://wiki.iks-project.eu/index.php/Main_Page):
   - [Apache stanbol](http://incubator.apache.org/stanbol/docs/trunk/factstore/specification.html)
