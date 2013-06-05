@@ -27,6 +27,7 @@
 - [Wf4Ever](http://purl.org/wf4ever/ro-bundle)
 - [currency2currency](http://www.currency2currency.org/)
 - [RDF Translator](http://rdf-translator.appspot.com/)
+- [National Library of Sweden](http://listserv.loc.gov/cgi-bin/wa?A2=ind1305&L=bibframe&P=49813&T=0)
 
 And these projects are considering/discussing it:
 
