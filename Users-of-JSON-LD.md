@@ -32,6 +32,7 @@
 
 And these projects are considering/discussing it:
 
+- [Yandex](https://github.com/bobuk/islands/issues/7)
 - [Helios](http://documentation.heliosvoting.org/verification-specs/helios-v4)
 - [unhosted.org](http://unhosted.org/)
 - [Joshfire Factory](http://developer.joshfire.com/doc/dev/datasources/normalization)
