@@ -30,6 +30,7 @@
 - [RDF Translator](http://rdf-translator.appspot.com/)
 - [National Library of Sweden](http://listserv.loc.gov/cgi-bin/wa?A2=ind1305&L=bibframe&P=49813&T=0)
 - [grids.by](http://www.grids.by/)
+- [LevelGraph-JSONLD](https://github.com/mcollina/levelgraph)
 
 And these projects are considering/discussing it:
 
