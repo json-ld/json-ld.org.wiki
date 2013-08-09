@@ -30,6 +30,7 @@
 - [currency2currency](http://www.currency2currency.org/)
 - [RDF Translator](http://rdf-translator.appspot.com/)
 - [National Library of Sweden](http://listserv.loc.gov/cgi-bin/wa?A2=ind1305&L=bibframe&P=49813&T=0)
+- [SMART Platforms](http://docs-v06.smartplatforms.org/howto/intro_to_jsonld/)
 - [grids.by](http://www.grids.by/)
 - [LevelGraph-JSONLD](https://github.com/mcollina/levelgraph)
 
@@ -40,7 +41,6 @@ And these projects are considering/discussing it:
 - [unhosted.org](http://unhosted.org/)
 - [Joshfire Factory](http://developer.joshfire.com/doc/dev/datasources/normalization)
 - [Midgard](https://github.com/midgardproject/midgard-core/issues/95)
-- [SMART Platforms](http://smartplatforms.org)
 - [gleams](http://glea.ms) - RSS, OPML and JSON feed publishing and aggregation platform that emphasizes minimalistic design and architecture, loosely connected decentralized networks, and open protocols. Planned are p2p payments, multi-network hashtag handling and various interoperable components for social and private messaging. 
 - [Profiles Research Networking Software](http://profiles.catalyst.harvard.edu/)
 - [OParl](http://oparl.de/), see also [this German discussion thread](https://github.com/OParl/specs/issues/10)
