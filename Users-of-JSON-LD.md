@@ -37,6 +37,7 @@
 And these projects are considering/discussing it:
 
 - [Yandex](https://github.com/bobuk/islands/issues/7)
+- [UK Ministry of Justice](http://blogs.justice.gov.uk/digital/open-data-markup-on-dsd-informational-services/)
 - [Helios](http://documentation.heliosvoting.org/verification-specs/helios-v4)
 - [unhosted.org](http://unhosted.org/)
 - [Joshfire Factory](http://developer.joshfire.com/doc/dev/datasources/normalization)
