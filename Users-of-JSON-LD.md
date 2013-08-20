@@ -45,4 +45,5 @@ And these projects are considering/discussing it:
 - [gleams](http://glea.ms) - RSS, OPML and JSON feed publishing and aggregation platform that emphasizes minimalistic design and architecture, loosely connected decentralized networks, and open protocols. Planned are p2p payments, multi-network hashtag handling and various interoperable components for social and private messaging. 
 - [Profiles Research Networking Software](http://profiles.catalyst.harvard.edu/)
 - [International Image Interoperability Framework: Image API 1.1](http://www-sul.stanford.edu/iiif/image-api/1.1/)
+- [International Image Interoperability Framework (IIIF): Metadata API](http://www.shared-canvas.org/datamodel/iiif/metadata-api.html)
 - [OParl](http://oparl.de/), see also [this German discussion thread](https://github.com/OParl/specs/issues/10)
