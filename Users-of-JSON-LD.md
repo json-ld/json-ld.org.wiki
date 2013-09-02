@@ -33,6 +33,7 @@
 - [SMART Platforms](http://docs-v06.smartplatforms.org/howto/intro_to_jsonld/)
 - [grids.by](http://www.grids.by/)
 - [LevelGraph-JSONLD](https://github.com/mcollina/levelgraph)
+- [visuaLOD](http://visualod.bitbucket.org/)
 
 And these projects are considering/discussing it:
 
