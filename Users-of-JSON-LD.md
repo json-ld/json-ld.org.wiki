@@ -35,6 +35,7 @@
 - [LevelGraph-JSONLD](https://github.com/mcollina/levelgraph)
 - [visuaLOD](http://visualod.bitbucket.org/)
 - [econ-ws](http://zbw.eu/labs/en/blog/extending-econ-ws-web-services-with-json-ld-and-other-rdf-output-formats)
+- [Open Digital Rights Language (ODRL)](http://www.w3.org/community/odrl/work/json/)
 
 And these projects are considering/discussing it:
 
