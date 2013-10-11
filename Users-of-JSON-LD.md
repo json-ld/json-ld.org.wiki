@@ -38,7 +38,7 @@
 - [Open Digital Rights Language (ODRL)](http://www.w3.org/community/odrl/work/json/)
 - [dbpedia lite](http://www.dbpedialite.org/)
 - [National Science, Technology, Engineering, and Mathematics Education Digital Library (NSDL)](https://groups.google.com/d/msg/learningreg-dev/IyWqk3dr_qw/7UzQt9r1oYAJ)
-- [CiNii](http://ci.nii.ac.jp/info/ja/index.html)
+- [CiNii Books ](http://ci.nii.ac.jp/info/ja/index.html)
 
 And these projects are considering/discussing it:
 
