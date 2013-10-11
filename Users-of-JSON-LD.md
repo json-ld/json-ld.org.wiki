@@ -38,12 +38,12 @@
 - [Open Digital Rights Language (ODRL)](http://www.w3.org/community/odrl/work/json/)
 - [dbpedia lite](http://www.dbpedialite.org/)
 - [National Science, Technology, Engineering, and Mathematics Education Digital Library (NSDL)](https://groups.google.com/d/msg/learningreg-dev/IyWqk3dr_qw/7UzQt9r1oYAJ)
+- [CiNii](http://ci.nii.ac.jp/info/ja/index.html)
 
 And these projects are considering/discussing it:
 
 - [Yandex](https://github.com/bobuk/islands/issues/7)
 - [UK Ministry of Justice](http://blogs.justice.gov.uk/digital/open-data-markup-on-dsd-informational-services/)
-- [Code4Lib Japan CiNii](http://slideshare.net/ikki.ohmukai/130831-code4libpub)
 - [JSON Activity Streams 2.0](http://tools.ietf.org/html/draft-snell-activitystreams)
 - [Helios](http://documentation.heliosvoting.org/verification-specs/helios-v4)
 - [unhosted.org](http://unhosted.org/)
