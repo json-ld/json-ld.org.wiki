@@ -40,6 +40,7 @@
 - [National Science, Technology, Engineering, and Mathematics Education Digital Library (NSDL)](https://groups.google.com/d/msg/learningreg-dev/IyWqk3dr_qw/7UzQt9r1oYAJ)
 - [CiNii Books ](http://ci.nii.ac.jp/info/ja/index.html)
 - [Linking Open Bibliographic Data (lobid.org)](https://wiki1.hbz-nrw.de/display/SEM/2013/09/19/Announcing+the+lobid+API+beta)
+- [Fiona](https://pypi.python.org/pypi/Fiona/0.14)
 
 And these projects are considering/discussing it:
 
