@@ -41,6 +41,7 @@
 - [CiNii Books ](http://ci.nii.ac.jp/info/ja/index.html)
 - [Linking Open Bibliographic Data (lobid.org)](https://wiki1.hbz-nrw.de/display/SEM/2013/09/19/Announcing+the+lobid+API+beta)
 - [Fiona](https://pypi.python.org/pypi/Fiona/0.14)
+- [FMLQL 1.1 (FileMan Query Language)](https://github.com/caregraf/FMQL/wiki/JSON-LD-for-V1.1)
 
 And these projects are considering/discussing it:
 
