@@ -44,6 +44,7 @@
 - [FMQL 1.1 (FileMan Query Language)](https://github.com/caregraf/FMQL/wiki/JSON-LD-for-V1.1)
 - [HealthData.gov](http://lists.w3.org/Archives/Public/public-rdf-comments/2013Nov/0059.html)
 - Dropbox (uses it for Actions in GMail)
+- [Drupal](https://drupal.org/project/jsonld)
 
 And these projects are considering/discussing it:
 
