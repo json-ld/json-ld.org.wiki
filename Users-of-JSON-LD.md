@@ -62,3 +62,4 @@ And these projects are considering/discussing it:
 - [International Image Interoperability Framework: Image API 1.1](http://www-sul.stanford.edu/iiif/image-api/1.1/)
 - [International Image Interoperability Framework (IIIF): Metadata API](http://www.shared-canvas.org/datamodel/iiif/metadata-api.html)
 - [OParl](http://oparl.de/), see also [this German discussion thread](https://github.com/OParl/specs/issues/10)
+- [Open Context: Data Publication for Cultural Heritage and Field Research](https://github.com/ekansa/open-context-code/commit/a1e566726b7b3c5617cfe0733c659ccaccf4c5dd)
