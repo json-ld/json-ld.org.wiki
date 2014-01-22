@@ -49,6 +49,7 @@
 - There exist (optional) modules for:
   - [Drupal](https://drupal.org/project/jsonld)
 - [UK Ministry of Justice Court and Tribunal Finder](https://courttribunalfinder.service.gov.uk/api.html) ([planned: Tribunal Decisions](http://blogs.justice.gov.uk/digital/open-data-markup-on-dsd-informational-services/)) 
+- [Profium Sense](http://www.profium.com/en/technologies/json-ld)
 
 And these projects are considering/discussing it:
 
