@@ -50,7 +50,8 @@
   - [Drupal](https://drupal.org/project/jsonld)
 - [UK Ministry of Justice Court and Tribunal Finder](https://courttribunalfinder.service.gov.uk/api.html) ([planned: Tribunal Decisions](http://blogs.justice.gov.uk/digital/open-data-markup-on-dsd-informational-services/)) 
 - [Profium Sense](http://www.profium.com/en/technologies/json-ld)
-- [OParl](http://oparl.de/) decided to use JSON-LD on 2014-01-22, see also [this German discussion thread](https://github.com/OParl/specs/issues/10)
+- [OParl](http://oparl.de/), see also [this German discussion thread](https://github.com/OParl/specs/issues/10)
+- [BBNS, Digital Heritage of Novi Sad](https://twitter.com/dooxan/status/427783150131879936)
 
 And these projects are considering/discussing it:
 
