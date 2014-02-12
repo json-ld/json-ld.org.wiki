@@ -26,6 +26,7 @@
 - [Beakit](http://www.beakit.com/)
 - [directory.occupy.net](directory.occupy.net)
 - [IMS Global - Learning Tools Interoperability v2.0](http://www.imsglobal.org//pressreleases/pr121113.html)
+- [Learning Registry](http://learningregistry.org)
 - [Open Annotation](http://www.openannotation.org/spec/core/publishing.html)
 - [Wf4Ever](http://purl.org/wf4ever/ro-bundle)
 - [currency2currency](http://www.currency2currency.org/)
