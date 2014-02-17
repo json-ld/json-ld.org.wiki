@@ -53,6 +53,7 @@
 - [Profium Sense](http://www.profium.com/en/technologies/json-ld)
 - [OParl](http://oparl.de/), see also [this German discussion thread](https://github.com/OParl/specs/issues/10)
 - [BBNS, Digital Heritage of Novi Sad](https://twitter.com/dooxan/status/427783150131879936)
+- [Standard Analytics' RJSONLD (JSON-LD packaging tool for R)](http://blog.standardanalytics.io/post/quantitative-arguments-as-hypermedia) 
 
 And these projects are considering/discussing it:
 
