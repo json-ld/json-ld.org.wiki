@@ -4,6 +4,7 @@
 - [Globo.com](http://slideshare.net/icaromedeiros/linked-data-at-globocom)
 - [PaySwarm](http://payswarm.com/)
 - [OCLC WorldCat](http://www.worldcat.org/) ([details](http://dataliberate.com/2013/06/content-negotiation-for-worldcat/))
+- [Enel](http://data.enel.com/)
 - [seevl](http://blog.seevl.net/2011/08/18/about-json-ld-and-content-negotiation/)
 - [Schema.org](http://blog.schema.org/2013/06/schemaorg-and-json-ld.html)
 - [IKS project](http://wiki.iks-project.eu/index.php/Main_Page):
