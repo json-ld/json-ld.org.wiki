@@ -57,17 +57,16 @@
 - [BBNS, Digital Heritage of Novi Sad](https://twitter.com/dooxan/status/427783150131879936)
 - [Standard Analytics' RJSONLD (JSON-LD packaging tool for R)](http://blog.standardanalytics.io/post/quantitative-arguments-as-hypermedia) 
 - [Learning Resource Metadata Initiative (LRMI)](https://github.com/inbloom/published-toolkit)
+- [Joshfire Factory](http://developer.joshfire.com/doc/dev/datasources/normalization)
+- [International Image Interoperability Framework: Image API 1.1](http://www-sul.stanford.edu/iiif/image-api/1.1/)
+- [International Image Interoperability Framework (IIIF): Metadata API](http://www.shared-canvas.org/datamodel/iiif/metadata-api.html)
 
 And these projects are considering/discussing it:
-
 
 - [JSON Activity Streams 2.0](http://tools.ietf.org/html/draft-snell-activitystreams)
 - [Helios](http://documentation.heliosvoting.org/verification-specs/helios-v4)
 - [unhosted.org](http://unhosted.org/)
-- [Joshfire Factory](http://developer.joshfire.com/doc/dev/datasources/normalization)
 - [Midgard](https://github.com/midgardproject/midgard-core/issues/95)
 - [gleams](http://glea.ms) - RSS, OPML and JSON feed publishing and aggregation platform that emphasizes minimalistic design and architecture, loosely connected decentralized networks, and open protocols. Planned are p2p payments, multi-network hashtag handling and various interoperable components for social and private messaging. 
 - [Profiles Research Networking Software](http://profiles.catalyst.harvard.edu/)
-- [International Image Interoperability Framework: Image API 1.1](http://www-sul.stanford.edu/iiif/image-api/1.1/)
-- [International Image Interoperability Framework (IIIF): Metadata API](http://www.shared-canvas.org/datamodel/iiif/metadata-api.html)
 - [Open Context: Data Publication for Cultural Heritage and Field Research](https://github.com/ekansa/open-context-code/commit/a1e566726b7b3c5617cfe0733c659ccaccf4c5dd)
