@@ -1,5 +1,6 @@
 - [Google](http://googleappsdeveloper.blogspot.co.uk/2013/05/introducing-actions-in-inbox-powered-by.html)
 - [BBC](http://www.bbc.co.uk/blogs/internet/posts/Linked-Data-Connecting-together-the-BBCs-Online-Content), see also [this discussion thread](http://lists.w3.org/Archives/Public/public-linked-json/2013Feb/0103.html)
+- [Yandex](http://help.yandex.com/webmaster/interactive-answers/buttons-description.xml)
 - [Digital Public Library of America platform](https://github.com/dpla/platform/wiki)
 - [Globo.com](http://slideshare.net/icaromedeiros/linked-data-at-globocom)
 - [PaySwarm](http://payswarm.com/)
@@ -59,7 +60,7 @@
 
 And these projects are considering/discussing it:
 
-- [Yandex](https://github.com/bobuk/islands/issues/7)
+
 - [JSON Activity Streams 2.0](http://tools.ietf.org/html/draft-snell-activitystreams)
 - [Helios](http://documentation.heliosvoting.org/verification-specs/helios-v4)
 - [unhosted.org](http://unhosted.org/)
