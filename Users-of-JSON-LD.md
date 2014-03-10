@@ -60,6 +60,7 @@
 - [Joshfire Factory](http://developer.joshfire.com/doc/dev/datasources/normalization)
 - [International Image Interoperability Framework: Image API 1.1](http://www-sul.stanford.edu/iiif/image-api/1.1/)
 - [International Image Interoperability Framework (IIIF): Metadata API](http://www.shared-canvas.org/datamodel/iiif/metadata-api.html)
+- [Open Data @ Tor Vergata](http://dati.uniroma2.it/)
 
 And these projects are considering/discussing it:
 
