@@ -62,6 +62,7 @@
 - [International Image Interoperability Framework (IIIF): Metadata API](http://www.shared-canvas.org/datamodel/iiif/metadata-api.html)
 - [Open Data @ Tor Vergata](http://dati.uniroma2.it/)
 - [IOTDB](https://iotdb.org/)
+- [UniProt](http://www.uniprot.org/)
 
 And these projects are considering/discussing it:
 
