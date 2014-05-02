@@ -17,6 +17,7 @@
   - [Proggis](http://bergie.iki.fi/blog/business_analytics_with_couchdb_and_noflo/)
 - [UKGovLD Registry](http://ukgovld-registry.dnsalias.net/)
 - [VIVO](http://vivoweb.org/) and [Harvard Catalyst](http://profiles.catalyst.harvard.edu/) ([details](http://www.w3.org/2013/socialweb/papers/LinkedDataOpenSocial.pdf))
+- Dropbox, Foursquare (use it for Actions in GMail)
 - [kTBS (Kernel for Trace Based System)](http://readthedocs.org/docs/kernel-for-trace-based-systems/en/latest/tutorials/rest-json.html)
 - [Semargl](http://semarglproject.org/)
 - OpenLink's
@@ -49,7 +50,6 @@
 - [FMQL 1.1 (FileMan Query Language)](https://github.com/caregraf/FMQL/wiki/JSON-LD-for-V1.1)
 - [HealthData.gov](http://lists.w3.org/Archives/Public/public-rdf-comments/2013Nov/0059.html)
 - [K-samsök (Swedish Open Cultural Heritage)](http://www.ksamsok.se/2013/12/06/uppdatering-i-k-samsok/)
-- Dropbox (uses it for Actions in GMail)
 - There exist (optional) modules for:
   - [Drupal](https://drupal.org/project/jsonld)
 - [UK Ministry of Justice Court and Tribunal Finder](https://courttribunalfinder.service.gov.uk/api.html) ([planned: Tribunal Decisions](http://blogs.justice.gov.uk/digital/open-data-markup-on-dsd-informational-services/)) 
