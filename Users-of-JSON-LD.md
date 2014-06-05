@@ -64,6 +64,7 @@
 - [Open Data @ Tor Vergata](http://dati.uniroma2.it/)
 - [IOTDB](https://iotdb.org/)
 - [UniProt](http://www.uniprot.org/)
+- [LocaliData](http://blog.localidata.com/2014/05/ya-podeis-utilizar-nuestros-datos-en.html)
 
 And these projects are considering/discussing it:
 
