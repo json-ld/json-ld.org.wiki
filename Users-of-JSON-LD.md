@@ -65,6 +65,7 @@
 - [IOTDB](https://iotdb.org/)
 - [UniProt](http://www.uniprot.org/)
 - [LocaliData](http://blog.localidata.com/2014/05/ya-podeis-utilizar-nuestros-datos-en.html)
+- [Language Application Grid](http://www.lrec-conf.org/proceedings/lrec2014/pdf/1016_Paper.pdf)
 
 And these projects are considering/discussing it:
 
