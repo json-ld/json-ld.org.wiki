@@ -68,6 +68,7 @@
 - [Language Application Grid](http://www.lrec-conf.org/proceedings/lrec2014/pdf/1016_Paper.pdf)
 - [Alveo Virtual Laboratory](http://www.lrec-conf.org/proceedings/lrec2014/pdf/628_Paper.pdf)
 - [PeerJ](https://peerj.com/)
+- [iRail](https://twitter.com/iRail/status/479204875931500544)
 
 And these projects are considering/discussing it:
 
