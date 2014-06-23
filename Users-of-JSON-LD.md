@@ -4,7 +4,7 @@
 - [Yandex](http://help.yandex.com/webmaster/interactive-answers/buttons-description.xml)
 - [Digital Public Library of America platform](https://github.com/dpla/platform/wiki)
 - [Globo.com](http://slideshare.net/icaromedeiros/linked-data-at-globocom)
-- [PaySwarm](http://payswarm.com/)
+- [Web Payments CG specs](http://web-payments.org/)
 - [OCLC WorldCat](http://www.worldcat.org/) ([details](http://dataliberate.com/2013/06/content-negotiation-for-worldcat/))
 - [Enel](http://data.enel.com/)
 - [seevl](http://blog.seevl.net/2011/08/18/about-json-ld-and-content-negotiation/)
