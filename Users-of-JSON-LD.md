@@ -69,6 +69,7 @@
 - [Alveo Virtual Laboratory](http://www.lrec-conf.org/proceedings/lrec2014/pdf/628_Paper.pdf)
 - [PeerJ](https://peerj.com/)
 - [iRail](https://twitter.com/iRail/status/479204875931500544)
+- [Encyclopedia of Life](http://eol.org/)
 
 And these projects are considering/discussing it:
 
