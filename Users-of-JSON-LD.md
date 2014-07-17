@@ -69,7 +69,7 @@
 - [PeerJ](https://peerj.com/)
 - [iRail](https://twitter.com/iRail/status/479204875931500544)
 - [Encyclopedia of Life](http://eol.org/)
-- [OPenGovLD](https://github.com/OpenGovLD/specs)
+- [OpenGovLD](https://github.com/OpenGovLD/specs)
 
 And these projects are considering/discussing it:
 
