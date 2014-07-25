@@ -72,7 +72,7 @@
 - [OpenGovLD](https://github.com/OpenGovLD/specs)
 
 And these projects are considering/discussing it:
-
+- [WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2014-July/004233.html)
 - [JSON Activity Streams 2.0](http://tools.ietf.org/html/draft-snell-activitystreams)
 - [Helios](http://documentation.heliosvoting.org/verification-specs/helios-v4)
 - [unhosted.org](http://unhosted.org/)
