@@ -1,7 +1,19 @@
-* Schema.org
-* Web Payments
-* [HydraCG](http://www.w3.org/ns/hydra/context.jsonld)
-* [GeoJSON-LD](https://github.com/geojson/geojson-ld/tree/master/contexts)
+* [Schema.org](http://schema.org)
+ * http://schema.org (needs content negotiation)
+* [Hydra](http://www.hydra-cg.com/spec/latest/core/)
+ * http://www.w3.org/ns/hydra/core
+* [vCard Ontology](http://www.w3.org/TR/vcard-rdf/)
+ * http://www.w3.org/2006/vcard/ns (needs content negotiation)
+* [FOAF](http://xmlns.com/foaf/spec/)
+ * http://xmlns.com/foaf/context
+* [GeoJSON-LD](https://github.com/geojson/geojson-ld)
+ * https://github.com/geojson/geojson-ld/tree/master/contexts
+* [IIIF Image API](http://iiif.io/api/image/2/)
+ * http://iiif.io/api/image/2/context.json
+* [IIIF Presentation API](http://iiif.io/api/presentation/2/)
+ * http://iiif.io/api/presentation/2/context.json
+* [RDFa Core Initial Context](http://www.w3.org/2011/rdfa-context/rdfa-1.1)
+ * http://www.w3.org/2013/json-ld-context/rdfa11
+* [Web Payments](https://web-payments.org/)
+ * multiple, see specs
 * [package.json](https://github.com/digitalbazaar/jsonld.js/issues/39)
-* [IIIF Image API](http://iiif.io/api/image/2/context.json)
-* [IIIF Presentation API](http://iiif.io/api/presentation/2/context.json)
