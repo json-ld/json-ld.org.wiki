@@ -17,3 +17,5 @@
 * [Web Payments](https://web-payments.org/)
  * multiple, see specs
 * [package.json](https://github.com/digitalbazaar/jsonld.js/issues/39)
+* [Research Object Bundle](https://w3id.org/bundle)
+ * https://w3id.org/bundle/context
