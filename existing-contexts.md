@@ -4,6 +4,9 @@
  * http://www.w3.org/ns/hydra/core
 * [LDP](http://www.w3.org/2012/ldp/wiki/Main_Page)
  * [work in progress](http://lists.w3.org/Archives/Public/public-linked-json/2014Jul/0050.html)
+* [ActivityStreams 2.0](http://activitystrea.ms)
+ * [activitystreams.jsonld](https://github.com/jasnell/activitystreams.jsonld/blob/master/activitystreams.jsonld)
+ * [actions.jsonld](https://github.com/jasnell/activitystreams.jsonld/blob/master/actions.jsonld)
 * [vCard Ontology](http://www.w3.org/TR/vcard-rdf/)
  * http://www.w3.org/2006/vcard/ns (needs content negotiation)
 * [FOAF](http://xmlns.com/foaf/spec/)
