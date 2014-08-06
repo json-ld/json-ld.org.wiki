@@ -71,6 +71,7 @@
 - [Encyclopedia of Life](http://eol.org/)
 - [OpenGovLD](https://github.com/OpenGovLD/specs)
 - [Open Archives Initiative Object Reuse and Exchange (OAI-ORE)](https://w3id.org/ore/)
+- [theThingbox.io](http://fundatrixblog.wordpress.com/2014/08/06/need-to-add-semantic-to-the-node-red-msg-payload/)
 
 And these projects are considering/discussing it:
 - [WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2014-July/004233.html)
