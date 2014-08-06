@@ -70,6 +70,7 @@
 - [iRail](https://twitter.com/iRail/status/479204875931500544)
 - [Encyclopedia of Life](http://eol.org/)
 - [OpenGovLD](https://github.com/OpenGovLD/specs)
+- [Open Archives Initiative Object Reuse and Exchange (OAI-ORE)](https://w3id.org/ore/)
 
 And these projects are considering/discussing it:
 - [WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2014-July/004233.html)
