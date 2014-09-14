@@ -74,6 +74,7 @@
 - [Open Archives Initiative Object Reuse and Exchange (OAI-ORE)](https://w3id.org/ore/)
 - [theThingbox.io](http://fundatrixblog.wordpress.com/2014/08/06/need-to-add-semantic-to-the-node-red-msg-payload/)
 - [Culturegraph](http://hub.culturegraph.org/entityfacts/118540238)
+- [parse.ly](http://www.parsely.com/)
 
 And these projects are considering/discussing it:
 - [WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2014-July/004233.html)
@@ -84,4 +85,3 @@ And these projects are considering/discussing it:
 - [gleams](http://glea.ms) - RSS, OPML and JSON feed publishing and aggregation platform that emphasizes minimalistic design and architecture, loosely connected decentralized networks, and open protocols. Planned are p2p payments, multi-network hashtag handling and various interoperable components for social and private messaging. 
 - [Profiles Research Networking Software](http://profiles.catalyst.harvard.edu/)
 - [Open Context: Data Publication for Cultural Heritage and Field Research](https://github.com/ekansa/open-context-code/commit/a1e566726b7b3c5617cfe0733c659ccaccf4c5dd)
-- [parse.ly](http://www.parsely.com/)
