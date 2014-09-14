@@ -84,3 +84,4 @@ And these projects are considering/discussing it:
 - [gleams](http://glea.ms) - RSS, OPML and JSON feed publishing and aggregation platform that emphasizes minimalistic design and architecture, loosely connected decentralized networks, and open protocols. Planned are p2p payments, multi-network hashtag handling and various interoperable components for social and private messaging. 
 - [Profiles Research Networking Software](http://profiles.catalyst.harvard.edu/)
 - [Open Context: Data Publication for Cultural Heritage and Field Research](https://github.com/ekansa/open-context-code/commit/a1e566726b7b3c5617cfe0733c659ccaccf4c5dd)
+- [parse.ly](http://www.parsely.com/)
