@@ -24,5 +24,7 @@
 * [package.json](https://github.com/digitalbazaar/jsonld.js/issues/39)
 * [Research Object Bundle](https://w3id.org/bundle)
  * https://w3id.org/bundle/context
+* [prefix.cc](http://prefix.cc)
+ * http://prefix.cc/context (and subsets using URLs of the form http://prefix.cc/foaf,rdf,rdfs.file.jsonld)
 * CultureGraph EntityFacts
  * http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld
