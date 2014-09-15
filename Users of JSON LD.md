@@ -75,6 +75,7 @@
 - [theThingbox.io](http://fundatrixblog.wordpress.com/2014/08/06/need-to-add-semantic-to-the-node-red-msg-payload/)
 - [Culturegraph](http://hub.culturegraph.org/entityfacts/118540238)
 - [parse.ly](http://www.parsely.com/)
+- [prefix.cc](http://prefix.cc)
 
 And these projects are considering/discussing it:
 - [WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2014-July/004233.html)
