@@ -28,3 +28,5 @@
  * http://prefix.cc/context (and subsets using URLs of the form http://prefix.cc/foaf,rdf,rdfs.file.jsonld)
 * CultureGraph EntityFacts
  * http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld
+* [RDF Data Cube](http://purl.org/linked-data/cube#)
+ * http://pebbie.org/context/qb
