@@ -5,6 +5,7 @@
 - [Digital Public Library of America platform](https://github.com/dpla/platform/wiki)
 - [Globo.com](http://slideshare.net/icaromedeiros/linked-data-at-globocom)
 - [Web Payments CG specs](http://web-payments.org/)
+- [JSON Activity Streams 2.0](http://www.w3.org/TR/activitystreams-core/)
 - [OCLC WorldCat](http://www.worldcat.org/) ([details](http://dataliberate.com/2013/06/content-negotiation-for-worldcat/))
 - [Enel](http://data.enel.com/)
 - [Europeana](http://labs.europeana.eu/api/record-jsonld/)
@@ -76,10 +77,10 @@
 - [Culturegraph](http://hub.culturegraph.org/entityfacts/118540238)
 - [parse.ly](http://www.parsely.com/)
 - [prefix.cc](http://prefix.cc)
+- [Blikk](http://blikk.co/en)
 
 And these projects are considering/discussing it:
 - [WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2014-July/004233.html)
-- [JSON Activity Streams 2.0](http://tools.ietf.org/html/draft-snell-activitystreams)
 - [Helios](http://documentation.heliosvoting.org/verification-specs/helios-v4)
 - [unhosted.org](http://unhosted.org/)
 - [Midgard](https://github.com/midgardproject/midgard-core/issues/95)
