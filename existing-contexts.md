@@ -7,6 +7,9 @@
 * [ActivityStreams 2.0](http://activitystrea.ms)
  * [activitystreams.jsonld](https://github.com/jasnell/activitystreams.jsonld/blob/master/activitystreams.jsonld)
  * [actions.jsonld](https://github.com/jasnell/activitystreams.jsonld/blob/master/actions.jsonld)
+* Open Badges (OBI)
+ * http://standard.openbadges.org/1.1/context.json
+ * issues: https://github.com/openbadges/openbadges-specification/issues
 * [vCard Ontology](http://www.w3.org/TR/vcard-rdf/)
  * http://www.w3.org/2006/vcard/ns (needs content negotiation)
 * [FOAF](http://xmlns.com/foaf/spec/)
