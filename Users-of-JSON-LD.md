@@ -19,7 +19,7 @@
   - [Palsu](http://blog.iks-project.eu/palsu-interactive-meeting-tool-using-vie-and-apache-stanbol/)
   - [Proggis](http://bergie.iki.fi/blog/business_analytics_with_couchdb_and_noflo/)
 - [UKGovLD Registry](http://ukgovld-registry.dnsalias.net/)
-- [Project Open Data Metadata Schema v1.1](https://project-open-data.cio.gov/v1.1/schema/)
+- The U.S. Government via [Project Open Data Metadata Schema v1.1](https://project-open-data.cio.gov/v1.1/schema/)
 - [VIVO](http://vivoweb.org/) and [Harvard Catalyst](http://profiles.catalyst.harvard.edu/) ([details](http://www.w3.org/2013/socialweb/papers/LinkedDataOpenSocial.pdf))
 - Dropbox, Foursquare (use it for Actions in GMail)
 - [kTBS (Kernel for Trace Based System)](http://readthedocs.org/docs/kernel-for-trace-based-systems/en/latest/tutorials/rest-json.html)
