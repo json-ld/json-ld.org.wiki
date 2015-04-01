@@ -1,4 +1,4 @@
-* [LOV](http://lov.okfn.org/dataset/lov/)
+* [Linked Open Vocabularies (LOV)](http://lov.okfn.org/dataset/lov/)
  * http://lov.okfn.org/dataset/lov/context
 * [Schema.org](http://schema.org)
  * http://schema.org (needs content negotiation)
