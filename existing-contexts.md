@@ -1,3 +1,5 @@
+* [LOV](http://lov.okfn.org/dataset/lov/)
+ * http://lov.okfn.org/dataset/lov/context
 * [Schema.org](http://schema.org)
  * http://schema.org (needs content negotiation)
 * [Hydra](http://www.hydra-cg.com/spec/latest/core/)
