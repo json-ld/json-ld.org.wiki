@@ -7,6 +7,7 @@
 - [Parse.ly Analytics](http://www.parsely.com/docs/integration/metadata/jsonld.html)
 - [Web Payments CG specs](http://web-payments.org/)
 - [JSON Activity Streams 2.0](http://www.w3.org/TR/activitystreams-core/)
+- [Open Badges 1.1](https://openbadgespec.org/)
 - [OCLC WorldCat](http://www.worldcat.org/) ([details](http://dataliberate.com/2013/06/content-negotiation-for-worldcat/))
 - [Enel](http://data.enel.com/)
 - [Europeana](http://labs.europeana.eu/api/record-jsonld/)
