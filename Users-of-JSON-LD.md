@@ -43,7 +43,7 @@
   - [Open Annotation](http://www.openannotation.org/spec/core/publishing.html)
   - [Annotopia](https://github.com/Annotopia/Annotopia)
   - [Wf4Ever Research Object Bundle](https://w3id.org/bundle/)
-  - [Apache Taverna](http://taverna.incubator.apache.org/)
+  - [Apache Taverna](http://taverna.incubator.apache.org/) (incl [namespaces](http://ns.taverna.org.uk/))
 - [currency2currency](http://www.currency2currency.org/)
 - [RDF Translator](http://rdf-translator.appspot.com/)
 - [National Library of Sweden](http://listserv.loc.gov/cgi-bin/wa?A2=ind1305&L=bibframe&P=49813&T=0)
