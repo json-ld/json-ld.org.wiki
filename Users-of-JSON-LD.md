@@ -13,8 +13,8 @@
 - [Europeana](http://labs.europeana.eu/api/record-jsonld/)
 - [seevl](http://blog.seevl.net/2011/08/18/about-json-ld-and-content-negotiation/)
 - [Schema.org](http://blog.schema.org/2013/06/schemaorg-and-json-ld.html)
+- [Apache Stanbol](http://stanbol.apache.org/docs/trunk/components/factstore/specification.html)
 - [IKS project](http://wiki.iks-project.eu/index.php/Main_Page):
-  - [Apache stanbol](http://incubator.apache.org/stanbol/docs/trunk/factstore/specification.html)
   - [VIE](http://viejs.org/)
   - [Create](http://createjs.org/)
   - [Palsu](http://blog.iks-project.eu/palsu-interactive-meeting-tool-using-vie-and-apache-stanbol/)
