@@ -89,6 +89,7 @@
 - [Blikk](http://blikk.co/en)
 - [Numishare](http://numismatics.org/search/apis)
 - [2inspire](http://www.2inspire.co.uk)
+- [OpenRisk] (https://www.openrisk.eu)
 
 And these projects are considering/discussing it:
 - [WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2014-July/004233.html)
