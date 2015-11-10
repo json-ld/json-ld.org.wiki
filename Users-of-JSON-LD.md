@@ -91,6 +91,7 @@
 - [2inspire](http://www.2inspire.co.uk)
 - [OpenRisk](https://www.openrisk.eu) (Open Risk API)
 - [Wistia](http://wistia.com/blog/seo-standard-embed)
+- [Tasytt](http://tasytt.com)
 
 And these projects are considering/discussing it:
 - [WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2014-July/004233.html)
