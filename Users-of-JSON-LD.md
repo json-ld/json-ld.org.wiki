@@ -93,6 +93,7 @@
 - [Wistia](http://wistia.com/blog/seo-standard-embed)
 - [Tasytt](http://tasytt.com)
 - [API Platform](https://api-platform.com)
+- [Vital](http://vital-iot.eu/) (see also [post on LinkedIn](https://www.linkedin.com/pulse/lightweight-interface-accessing-iot-systems-smart-city-john-soldatos))
 
 And these projects are considering/discussing it:
 - [WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2014-July/004233.html)
