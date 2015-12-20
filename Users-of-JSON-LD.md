@@ -1,4 +1,4 @@
-- [Google](http://googleappsdeveloper.blogspot.co.uk/2013/05/introducing-actions-in-inbox-powered-by.html)
+- [Google Knowledge Graph Search API](https://developers.google.com/knowledge-graph/), [Actions](http://googleappsdeveloper.blogspot.co.uk/2013/05/introducing-actions-in-inbox-powered-by.html), and [many more](https://developers.google.com/structured-data/)
 - [BBC](http://www.bbc.co.uk/blogs/internet/posts/Linked-Data-Connecting-together-the-BBCs-Online-Content), see also [this discussion thread](http://lists.w3.org/Archives/Public/public-linked-json/2013Feb/0103.html)
 - [Microsoft](http://msdn.microsoft.com/en-us/library/dn632191.aspx)
 - [Yandex](http://help.yandex.com/webmaster/interactive-answers/buttons-description.xml)
