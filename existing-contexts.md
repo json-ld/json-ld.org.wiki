@@ -35,3 +35,5 @@
  * http://hub.culturegraph.org/entityfacts/context/v1/entityfacts.jsonld
 * [RDF Data Cube](http://purl.org/linked-data/cube#)
  * http://pebbie.org/context/qb
+* [CSVW Namespace Vocabulary Terms]
+ * https://www.w3.org/ns/csvw
