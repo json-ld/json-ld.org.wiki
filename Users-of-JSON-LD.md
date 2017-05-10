@@ -96,7 +96,7 @@
 - [Vital](http://vital-iot.eu/) (see also [post on LinkedIn](https://www.linkedin.com/pulse/lightweight-interface-accessing-iot-systems-smart-city-john-soldatos))
 - [DIG Project](http://dig.isi.edu) (USC/ISI)
 - [Carbon LDP](https://carbonldp.com)
-
+- [WRIO Internet OS](https://https://wrioos.com)
 
 And these projects are considering/discussing it:
 - [WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2014-July/004233.html)
