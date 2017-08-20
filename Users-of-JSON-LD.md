@@ -14,7 +14,7 @@
 - [seevl](http://blog.seevl.net/2011/08/18/about-json-ld-and-content-negotiation/)
 - [Schema.org](http://blog.schema.org/2013/06/schemaorg-and-json-ld.html)
 - [rdf4j Sesame](http://rdf4j.org/)
-- [Apache Jena] (https://jena.apache.org/documentation/io/)
+- [Apache Jena](https://jena.apache.org/documentation/io/)
 - [Apache Stanbol](http://stanbol.apache.org/docs/trunk/components/factstore/specification.html)
 - [IKS project](http://wiki.iks-project.eu/index.php/Main_Page):
   - [VIE](http://viejs.org/)
