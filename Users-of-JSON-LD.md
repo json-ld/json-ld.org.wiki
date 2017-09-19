@@ -4,6 +4,7 @@
 - [Yandex](http://help.yandex.com/webmaster/interactive-answers/buttons-description.xml)
 - [Digital Public Library of America platform](https://github.com/dpla/platform/wiki)
 - [Globo.com](http://slideshare.net/icaromedeiros/linked-data-at-globocom)
+- [Jus.com.br](https://jus.com.br)
 - [Parse.ly Analytics](http://www.parsely.com/docs/integration/metadata/jsonld.html)
 - [Web Payments CG specs](http://web-payments.org/)
 - [JSON Activity Streams 2.0](http://www.w3.org/TR/activitystreams-core/)
