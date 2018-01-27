@@ -213,7 +213,7 @@ Named Graphs have been supported since 1.0 using the `@graph` key, but this adds
     "name": "http://xmlns.com/foaf/0.1/name",
     "knows": "http://xmlns.com/foaf/0.1/knows",
     "claim": {
-     "@id": "https://w3id.org/credentials#claim",
+      "@id": "https://w3id.org/credentials#claim",
       "@container": "@graph"
     }
   },
