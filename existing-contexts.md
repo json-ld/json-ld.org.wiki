@@ -1,7 +1,8 @@
 * [Linked Open Vocabularies (LOV)](http://lov.okfn.org/dataset/lov/)
   * http://lov.okfn.org/dataset/lov/context
 * [Schema.org](http://schema.org)
-  * http://schema.org (needs content negotiation)
+  * https://schema.org/docs/jsonldcontext.json
+  * http://schema.org (`Accept: application/ld+json`)
 * [Hydra](http://www.hydra-cg.com/spec/latest/core/)
   * http://www.w3.org/ns/hydra/core
 * W3C [Linked Data Platform (LDP)](https://www.w3.org/TR/ldp/)
