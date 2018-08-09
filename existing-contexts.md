@@ -43,4 +43,4 @@
   * https://www.w3.org/ns/csvw
 * W3C [PROV-O](http://www.w3.org/TR/prov-o/) 
   * Unofficial [PROV-JSONLD](https://eprints.soton.ac.uk/395985/) [doi:10.1007/978-3-319-40593-3_15](https://doi.org/10.1007/978-3-319-40593-3_15)
-    * https://provenance.ecs.soton.ac.uk/prov.jsonld (404 Not Found since 2018-03-28)
+    * https://openprovenance.org/prov.jsonld
