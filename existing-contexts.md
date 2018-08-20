@@ -24,6 +24,10 @@
   * http://iiif.io/api/image/2/context.json
 * [IIIF Presentation API](http://iiif.io/api/presentation/2/)
   * http://iiif.io/api/presentation/2/context.json
+* [lobid](https://lobid.org)
+  * context for bibliographic descriptions in lobid-resources: http://lobid.org/resources/context.jsonld
+  * context for organisation descriptions in lobid-organisations: http://lobid.org/organisations/context.jsonld
+  * context for the Integrated Authority File (Gemeinsame Normdatei, GND): http://lobid.org/gnd/context.jsonld
 * [RDFa Core Initial Context](http://www.w3.org/2011/rdfa-context/rdfa-1.1)
   * http://www.w3.org/2013/json-ld-context/rdfa11
 * [Web Payments](https://web-payments.org/)
