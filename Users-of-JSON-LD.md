@@ -100,6 +100,7 @@
 - [WRIO Internet OS](https://wrioos.com)
 - [Ooou](https://nakigoe.github.io)
 - [Springer Nature SciGraph](https://scigraph.springernature.com/explorer)
+- [Renku](https://datascience.ch/renku/)
 
 And these projects are considering/discussing it:
 - [WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2014-July/004233.html)
