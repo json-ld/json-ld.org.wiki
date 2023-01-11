@@ -100,6 +100,10 @@
 - [Ooou](https://nakigoe.github.io)
 - [Springer Nature SciGraph](https://scigraph.springernature.com/explorer)
 - [Renku](https://datascience.ch/renku/)
+- [Case Western Reserve University, SDLE Research Center](https://sdle.case.edu)
+  - [Materials Data Science for Stockpile Stewardship(MDS3), DOE NNSA Center of Excellence](https://mds3-coe.com)
+  - [Center for Advancing Sustainable and Distributed Fertilizer (CASFER), NSF Eng. Res. Center](https://casfer.us)
+  - [Materials Data Science for Reliability & Degradation (MDS-Rely), NSF IUCRC](https://mds-rely.org/)
 
 And these projects are considering/discussing it:
 - [WikiData](http://lists.wikimedia.org/pipermail/wikidata-l/2014-July/004233.html)
